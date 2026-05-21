@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Shopiflyz | Home & Recommendations</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="icon" href="assets/images/ico.ico">
+</head>
+<body>
+<div class="top-bar">
+  <div class="container header-main">
+    <div class="logo-area">
+      <button class="menu-icon-btn" id="menuIconBtn" aria-label="Menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <div class="logo">
+        <a href="index.html">
+          <img src="assets/images/logo (2).png" alt="NovaShop Logo">
+        </a>
+      </div>
+    </div>
+    <div class="search-wrapper">
+      <div class="search-box">
+        <input type="text" placeholder="Search for products, brands and more...">
+        <button>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="nav-icons">
+      <span class="wishlist-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+        </svg>
+      </span>
+      <span id="cartIcon" class="cart-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="9" cy="21" r="1"></circle>
+          <circle cx="20" cy="21" r="1"></circle>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+        </svg>
+      </span>
+      <span class="user-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+          <circle cx="12" cy="7" r="4"></circle>
+        </svg>
+      </span>
+    </div>
+  </div>
+</div>
+
+<!-- Slide-out Menu Overlay -->
+<div class="menu-overlay" id="menuOverlay"></div>
+
+<!-- Slide-out Sidebar Menu -->
+<div class="slide-menu" id="slideMenu">
+  <div class="slide-menu-header">
+    <h3>✨ Menu</h3>
+    <button class="close-menu-btn" id="closeMenuBtn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+  <ul>
+    <li class="active">
+      <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2h-5v-7H9v7H5a2 2 0 0 1-2-2z"></path>
+      </svg>
+      🏠 Home
+    </li>
+    <li>
+      <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+        <line x1="16" y1="21" x2="16" y2="5"></line>
+        <line x1="8" y1="21" x2="8" y2="5"></line>
+        <line x1="5" y1="5" x2="19" y2="5"></line>
+      </svg>
+      📂 Categories
+    </li>
+    <li>
+      <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 2L15 8.5L22 9.5L17 14L18.5 21L12 17.5L5.5 21L7 14L2 9.5L9 8.5L12 2z"></path>
+      </svg>
+      🔥 Deals
+    </li>
+    <li>
+      <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M22 12h-4l-3 9-4-18-3 9H2"></path>
+      </svg>
+      ✨ New Arrivals
+    </li>
+    <li>
+      <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+      ⭐ Best Sellers
+    </li>
+    <li>
+      <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M20 7h-4.18A3 3 0 0 0 16 5.18V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v1.18A3 3 0 0 0 8.18 7H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"></path>
+        <line x1="12" y1="13" x2="12" y2="17"></line>
+        <line x1="9" y1="15" x2="15" y2="15"></line>
+      </svg>
+      🏷️ Brands
+    </li>
+    <li>
+      <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect>
+        <circle cx="8.5" cy="8.5" r="1.5"></circle>
+        <circle cx="15.5" cy="15.5" r="1.5"></circle>
+        <line x1="9.5" y1="14.5" x2="14.5" y2="9.5"></line>
+      </svg>
+      🎨 Collections
+    </li>
+    <li>
+      <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M3 6h18v12H3z"></path>
+        <path d="M8 6V4h8v2"></path>
+        <line x1="8" y1="10" x2="16" y2="10"></line>
+      </svg>
+      📦 My Orders
+    </li>
+    <li>
+      <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+      </svg>
+      💖 Wishlist
+    </li>
+    <li>
+      <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 2a10 10 0 1 0 10 10 10 10 0 0 0-10-10z"></path>
+        <path d="M12 6v6l4 2"></path>
+      </svg>
+      🎟️ Coupons
+    </li>
+    <li>
+      <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+        <circle cx="12" cy="10" r="3"></circle>
+      </svg>
+      📍 Addresses
+    </li>
+    <li>
+      <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="12" cy="12" r="3"></circle>
+        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+      </svg>
+      ⚙️ Account Settings
+    </li>
+  </ul>
+</div>
+
+<div class="container">
+  <div class="shop-layout">
+    <!-- Main Content Area (Full width now!) -->
+    <div class="main-content">
+      <!-- Slideshow Section -->
+      <div class="slideshow-container">
+        <div class="slide">
+          <img class="slide-img" src="https://picsum.photos/id/20/1400/400" alt="Fashion Sale">
+          <div class="slide-caption">🔥 Summer Sale - Up to 70% Off! 🔥</div>
+        </div>
+        <div class="slide">
+          <img class="slide-img" src="https://picsum.photos/id/26/1400/400" alt="New Arrivals">
+          <div class="slide-caption">✨ New Arrivals - Shop the Latest Trends ✨</div>
+        </div>
+        <div class="slide">
+          <img class="slide-img" src="https://picsum.photos/id/30/1400/400" alt="Electronics Deals">
+          <div class="slide-caption">📱 Electronics Deals - Up to 40% Off 📱</div>
+        </div>
+        <div class="slide">
+          <img class="slide-img" src="https://picsum.photos/id/41/1400/400" alt="Free Shipping">
+          <div class="slide-caption">🚚 Free Shipping on Orders Over $50 🚚</div>
+        </div>
+        
+        <button class="prev" aria-label="Previous slide">❮</button>
+        <button class="next" aria-label="Next slide">❯</button>
+        
+        <div class="dots-container"></div>
+      </div>
+
+      <!-- Category Badges -->
+      <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px;">
+        <span class="light-mode-badge">Fashion</span>
+        <span class="light-mode-badge">Beauty</span>
+        <span class="light-mode-badge">Electronics</span>
+        <span class="light-mode-badge">Home & Living</span>
+        <span class="light-mode-badge">Sports</span>
+        <span class="light-mode-badge">More</span>
+      </div>
+      
+      <!-- Promo Banner -->
+      <div style="display: flex; flex-wrap: wrap; gap: 20px; background: #fff6e8; border-radius: 28px; padding: 20px; margin-bottom: 20px;">
+        <div><strong>⚡ Flash Sale</strong><br>Limited time deals<br>Up to 70% Off<br>02:45 - 18</div>
+        <div><strong>🚚 Free Shipping</strong><br>On orders over $50<br>Shop now ➡️</div>
+        <div><strong>🆕 New Arrivals</strong><br>Check out the latest trends<br>Shop now ➡️</div>
+      </div>
+      
+      <!-- Best Deals Section -->
+      <h3 class="section-title">🔥 Best Deals for You</h3>
+      <div class="cards-grid">
+        <div class="product-card">
+          <img class="product-img" src="assets/images/sneaker.jpg" alt="Sneaker">
+          <div class="product-title">Air Max 270 React</div>
+          <div class="product-sub">Women's Shoes</div>
+          <div class="price">$129.99</div>
+          <div class="rating">★★★★☆ 4.8 (124)</div>
+        </div>
+        <div class="product-card">
+          <img class="product-img" src="assets/images/smart watch.webp" alt="Smartwatch">
+          <div class="product-title">Apple Watch Series 9</div>
+          <div class="product-sub">4 times Midnight</div>
+          <div class="price">$359.00</div>
+          <div class="rating">★★★★★ 4.9 (98)</div>
+        </div>
+        <div class="product-card">
+          <img class="product-img" src="assets/images/perfume.webp" alt="Perfume">
+          <div class="product-title">Chanel Chance Eau Tendre</div>
+          <div class="product-sub">EDP 100ml</div>
+          <div class="price">$89.99</div>
+          <div class="rating">★★★★☆ 4.7 (86)</div>
+        </div>
+        <div class="product-card">
+          <img class="product-img" src="assets/images/head phones.jpg" alt="Headphones">
+          <div class="product-title">Sony WH-1000XM5</div>
+          <div class="product-sub">Wireless</div>
+          <div class="price">$299.00</div>
+          <div class="rating">★★★★★ 4.9 (170)</div>
+        </div>
+      </div>
+      
+      <!-- Recommended Section -->
+      <h3 class="section-title">✨ Recommended for You</h3>
+      <div class="cards-grid">
+        <div class="product-card">
+          <img class="product-img" src="assets/images/tshirt.jpg" alt="Shirt">
+          <div class="product-title">Oversized Cotton Shirt</div>
+          <div class="product-sub">Bingo</div>
+          <div class="price">$29.99</div>
+          <div class="rating">★★★☆☆ 6.5 (66)</div>
+        </div>
+        <div class="product-card">
+          <img class="product-img" src="assets/images/bags.webp" alt="Bag">
+          <div class="product-title">Minimalist Shoulder Bag</div>
+          <div class="product-sub">Olive Green</div>
+          <div class="price">$39.99</div>
+          <div class="rating">★★★☆☆ 6.5 (66)</div>
+        </div>
+        <div class="product-card">
+          <img class="product-img" src="assets/images/serum.webp" alt="Serum">
+          <div class="product-title">The Ordinary Niacinamide</div>
+          <div class="product-sub">10% + Zinc 15% 30ml</div>
+          <div class="price">$6.75</div>
+          <div class="rating">★★★☆☆ 6.5 (66)</div>
+        </div>
+        <div class="product-card">
+          <img class="product-img" src="assets/images/smart watch.webp" alt="Watch">
+          <div class="product-title">Fossil Gen 8 Smartwatch</div>
+          <div class="product-sub">Black Silicone</div>
+          <div class="price">$215.10</div>
+          <div class="rating">★★★☆☆ 6.5 (66)</div>
+        </div>
+      </div>
+      
+      <div class="features">
+        <div class="feature-item">🌙 Light Mode<br><small>Save on Payment</small><br>100% secure</div>
+        <div class="feature-item">🔄 Easy Returns<br><small>30-day return policy</small></div>
+        <div class="feature-item">⭐ Trusted by Thousands<br><small>4.8 average rating</small></div>
+      </div>
+    </div>
+
+    <!-- Right Sidebar - You Might Also Like & Recently Viewed -->
+    <div class="right-sidebar">
+      <!-- You Might Also Like Box -->
+      <div class="suggestions-box">
+        <h3>✨ You might also like</h3>
+        <div class="suggestion-item">
+          <img class="suggestion-item-img" src="assets/images/dunklow.webp" alt="Ray-Ban">
+          <div class="suggestion-item-info">
+            <div class="suggestion-item-title">Ray-Ban Wayfarer</div>
+            <div class="suggestion-item-desc">Classic Black</div>
+            <div class="suggestion-item-price">$155.00</div>
+          </div>
+        </div>
+        <div class="suggestion-item">
+          <img class="suggestion-item-img" src="assets/images/airmax90.jpg" alt="Nike Air Force">
+          <div class="suggestion-item-info">
+            <div class="suggestion-item-title">Nike Air Force 1 '07</div>
+            <div class="suggestion-item-desc">White</div>
+            <div class="suggestion-item-price">$109.99</div>
+          </div>
+        </div>
+        <div class="suggestion-item">
+          <img class="suggestion-item-img" src="assets/images/smart watch.webp" alt="Apple Watch">
+          <div class="suggestion-item-info">
+            <div class="suggestion-item-title">Apple Watch SE</div>
+            <div class="suggestion-item-desc">Midnight</div>
+            <div class="suggestion-item-price">$249.00</div>
+          </div>
+        </div>
+        <div class="suggestion-item">
+          <img class="suggestion-item-img" src="assets/images/bags.webp" alt="Bose">
+          <div class="suggestion-item-info">
+            <div class="suggestion-item-title">Bose QC45</div>
+            <div class="suggestion-item-desc">Black</div>
+            <div class="suggestion-item-price">$279.00</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recently Viewed Box -->
+      <div class="recent-box">
+        <h3>👁️ Recently Viewed</h3>
+        <div class="recent-item">
+          <img class="recent-item-img" src="assets/images/smart watch.webp" alt="Sony">
+          <span class="recent-item-name">Sony WH-1000XM5</span>
+        </div>
+        <div class="recent-item">
+          <img class="recent-item-img" src="assets/images/head phones.jpg" alt="Gentle Monster">
+          <span class="recent-item-name">Gentle Monster Lilit</span>
+        </div>
+        <div class="recent-item">
+          <img class="recent-item-img" src="assets/images/sneaker4.jfif" alt="Air Max">
+          <span class="recent-item-name">Air Max 270 React</span>
+        </div>
+        <div class="recent-item">
+          <img class="recent-item-img" src="assets/images/bags.webp" alt="Shoulder Bag">
+          <span class="recent-item-name">Minimalist Shoulder Bag</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Footer -->
+  <footer class="contact" role="contentinfo">
+    <div class="contact-info">
+      <div class="first-info">
+        <img src="assets/images/logo (2).png" alt="NovaShop Logo" class="footer-logo">
+        <address>
+          <p>Pakistan KPK, Mardan street 14,<br>Barkhandi 23200</p>
+          <p>📞 <a href="tel:+923454758655">+923454758655</a></p>
+          <p>📧 <a href="mailto:khansfaizan383@gmail.com">khansfaizan383@gmail.com</a></p>
+        </address>
+        <div class="social-icon">
+          <a href="#" aria-label="Facebook">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+          <a href="#" aria-label="Twitter">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+            </svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="second-info">
+        <h4>Support</h4>
+        <ul><li><a href="#">Contact us</a></li><li><a href="#">About us</a></li><li><a href="#">Returns</a></li><li><a href="#">Privacy & Policy</a></li></ul>
+      </div>
+      <div class="third-info">
+        <h4>Shop</h4>
+        <ul><li><a href="#">Men's Shopping</a></li><li><a href="#">Women's Shopping</a></li><li><a href="#">Kids Shopping</a></li><li><a href="#">Discount</a></li></ul>
+      </div>
+      <div class="fourth-info">
+        <h4>Company</h4>
+        <ul><li><a href="#">About</a></li><li><a href="#">Blog</a></li><li><a href="#">Login</a></li></ul>
+      </div>
+      <div class="five">
+        <h4>Subscribe</h4>
+        <p>Receive Updates, Hot Deals, Send New Updates To Your Inbox Daily.</p>
+        <p>Get 10% off on your first purchase when you subscribe.</p>
+      </div>
+    </div>
+  </footer>
+  
+  <div class="end">
+    <p>&copy; 2025 NovaShop. All Rights Reserved. Designed By Ahmad Faizan Khan</p>
+  </div>
+</div>
+
+<!-- Cart Modal -->
+<div id="cartModal" class="cart-modal">
+  <div class="cart-modal-content">
+    <span class="close-modal">&times;</span>
+    <div class="cart-header">
+      <h2>🛒 My Cart (4)</h2>
+      <a href="#" class="back-link" id="closeCartLink">← Continue Shopping</a>
+    </div>
+    <div class="cart-wrapper">
+      <div class="cart-items">
+        <div class="cart-item">
+          <div class="cart-img"><img src="assets/images/airmax90.jpg" alt="Air Max"></div>
+          <div class="cart-details"><strong>Air Max 270 React</strong><br>Women's Shoes</div>
+          <div class="cart-price">$129.99</div>
+          <div class="quantity-selector"><button class="qty-minus">-</button><span class="qty-num">1</span><button class="qty-plus">+</button></div>
+        </div>
+        <div class="cart-item">
+          <div class="cart-img"><img src="assets/images/blazer mid.jpg" alt="Chanel"></div>
+          <div class="cart-details"><strong>Chanel Chance</strong><br>Eau Tendre EDP 100ml</div>
+          <div class="cart-price">$89.99</div>
+          <div class="quantity-selector"><button class="qty-minus">-</button><span class="qty-num">1</span><button class="qty-plus">+</button></div>
+        </div>
+        <div class="cart-item">
+          <div class="cart-img"><img src="assets/images/bags.webp" alt="Shoulder Bag"></div>
+          <div class="cart-details"><strong>Minimalist Shoulder Bag</strong><br>Olive Green</div>
+          <div class="cart-price">$39.99</div>
+          <div class="quantity-selector"><button class="qty-minus">-</button><span class="qty-num">1</span><button class="qty-plus">+</button></div>
+        </div>
+        <div class="cart-item">
+          <div class="cart-img"><img src="assets/images/jor.webp" alt="Sunglasses"></div>
+          <div class="cart-details"><strong>Gentle Monster</strong><br>Lilit O1 Sunglasses</div>
+          <div class="cart-price">$199.00</div>
+          <div class="quantity-selector"><button class="qty-minus">-</button><span class="qty-num">1</span><button class="qty-plus">+</button></div>
+        </div>
+        <div class="coupon">
+          <input type="text" id="couponInput" placeholder="Coupon Code (SAVE10)">
+          <button class="btn-primary" id="applyCouponBtn">Apply</button>
+        </div>
+      </div>
+      <div class="order-summary">
+        <h3>Order Summary</h3>
+        <div class="summary-row"><span>Subtotal</span><span id="subtotal">$458.97</span></div>
+        <div class="summary-row"><span>Discount</span><span id="discount">-$45.50</span></div>
+        <div class="summary-row"><span>Shipping</span><span>Free</span></div>
+        <div class="summary-row total-row"><span>Total</span><span id="total">$413.07</span></div>
+        <button class="btn-checkout" id="checkoutBtn">Checkout (4) →</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

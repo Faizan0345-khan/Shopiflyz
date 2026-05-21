@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Shopiflyz | Product Details</title>
+  <link rel="stylesheet" href="product.css">
+   <link rel="icon" href="assets/images/ico.ico">
+</head>
+<body>
+<div class="top-bar">
+  <div class="container header-main">
+    <div class="logo-area">
+      <button class="menu-icon-btn" id="menuIconBtn" aria-label="Menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <div class="logo">
+        <a href="index.html">
+          <img src="assets/images/logo (2).png" alt="Shopiflyz Logo">
+        </a>
+      </div>
+    </div>
+    <div class="search-wrapper">
+      <div class="search-box">
+        <input type="text" placeholder="Search for products, brands and more...">
+        <button>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="nav-icons">
+      <span class="wishlist-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+        </svg>
+      </span>
+      <span id="cartIcon" class="cart-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="9" cy="21" r="1"></circle>
+          <circle cx="20" cy="21" r="1"></circle>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+        </svg>
+      </span>
+      <span class="user-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+          <circle cx="12" cy="7" r="4"></circle>
+        </svg>
+      </span>
+    </div>
+  </div>
+</div>
+
+<!-- Slide-out Menu Overlay -->
+<div class="menu-overlay" id="menuOverlay"></div>
+
+<!-- Slide-out Sidebar Menu -->
+<div class="slide-menu" id="slideMenu">
+  <div class="slide-menu-header">
+    <h3> Menu</h3>
+    <button class="close-menu-btn" id="closeMenuBtn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+  <ul>
+    <li>
+      <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2h-5v-7H9v7H5a2 2 0 0 1-2-2z"></path>
+      </svg>
+       Home
+    </li>
+    <li>
+      <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+        <line x1="16" y1="21" x2="16" y2="5"></line>
+        <line x1="8" y1="21" x2="8" y2="5"></line>
+        <line x1="5" y1="5" x2="19" y2="5"></line>
+      </svg>
+       Categories
+    </li>
+    <li>
+      <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 2L15 8.5L22 9.5L17 14L18.5 21L12 17.5L5.5 21L7 14L2 9.5L9 8.5L12 2z"></path>
+      </svg>
+       Deals
+    </li>
+    <li>
+      <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M22 12h-4l-3 9-4-18-3 9H2"></path>
+      </svg>
+       New Arrivals
+    </li>
+    <li>
+      <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+       Best Sellers
+    </li>
+    <li>
+      <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M20 7h-4.18A3 3 0 0 0 16 5.18V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v1.18A3 3 0 0 0 8.18 7H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"></path>
+        <line x1="12" y1="13" x2="12" y2="17"></line>
+        <line x1="9" y1="15" x2="15" y2="15"></line>
+      </svg>
+       Brands
+    </li>
+    <li>
+      <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect>
+        <circle cx="8.5" cy="8.5" r="1.5"></circle>
+        <circle cx="15.5" cy="15.5" r="1.5"></circle>
+        <line x1="9.5" y1="14.5" x2="14.5" y2="9.5"></line>
+      </svg>
+       Collections
+    </li>
+    <li>
+      <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M3 6h18v12H3z"></path>
+        <path d="M8 6V4h8v2"></path>
+        <line x1="8" y1="10" x2="16" y2="10"></line>
+      </svg>
+       My Orders
+    </li>
+    <li>
+      <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+      </svg>
+       Wishlist
+    </li>
+    <li>
+      <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 2a10 10 0 1 0 10 10 10 10 0 0 0-10-10z"></path>
+        <path d="M12 6v6l4 2"></path>
+      </svg>
+       Coupons
+    </li>
+    <li>
+      <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+        <circle cx="12" cy="10" r="3"></circle>
+      </svg>
+       Addresses
+    </li>
+    <li>
+      <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="12" cy="12" r="3"></circle>
+        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+      </svg>
+       Account Settings
+    </li>
+  </ul>
+</div>
+
+<div class="container">
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <a href="index.html">Home</a> <span>›</span>
+    <a href="#">Shoes</a> <span>›</span>
+    <span style="color: #1e2a3e;">Air Max 270 React</span>
+  </div>
+
+  <!-- Product Detail Section -->
+  <div class="product-detail">
+    <div class="product-gallery">
+      <img class="main-image" id="mainImage" src="assets/images/sneaker.jpg" alt="Product Main Image">
+      <div class="thumbnail-grid">
+        <img class="thumbnail active" src="assets/images/sneaker2.webp" alt="Thumbnail 1" data-img="assets/images/sneaker2.webp">
+        <img class="thumbnail" src="assets/images/sneaker 3.jfif" alt="Thumbnail 2" data-img="assets/images/sneaker 3.jfif">
+        <img class="thumbnail" src="assets/images/sneaker4.jfif" alt="Thumbnail 3" data-img="assets/images/sneaker4.jfif">
+        <img class="thumbnail" src="assets/images/sneaker5.jfif" alt="Thumbnail 4" data-img="assets/images/sneaker5.jfif">
+      </div>
+    </div>
+    <div class="product-info">
+      <div class="product-brand">NIKE</div>
+      <h1 class="product-name">Air Max 270 React</h1>
+      <div class="product-rating">
+        <div class="stars">★★★★☆</div>
+        <span class="review-count">4.8 (124 reviews)</span>
+      </div>
+      <div class="product-price">
+        $129.99
+        <span class="original-price">$189.99</span>
+        <span class="discount-badge">-32%</span>
+      </div>
+      <div class="product-description">
+        The Nike Air Max 270 React combines breathable mesh and synthetic materials with a lightweight design. 
+        The heel features Nike's largest Air Max unit for maximum comfort, while the foam midsole provides a smooth, 
+        responsive ride. Perfect for all-day wear and casual styling.
+      </div>
+      <div class="product-meta">
+        <div class="meta-item">
+          <span class="meta-label">Color:</span>
+          <span class="meta-value">Black/White/Red</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Size:</span>
+          <span class="meta-value">US 7, 8, 9, 10, 11</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Material:</span>
+          <span class="meta-value">Mesh, Synthetic Leather</span>
+        </div>
+      </div>
+      <div class="quantity-selector-large">
+        <button id="qtyMinus">-</button>
+        <span id="productQty">1</span>
+        <button id="qtyPlus">+</button>
+      </div>
+      <div class="action-buttons">
+        <button class="btn-add-cart" id="addToCartBtn">Add to Cart 🛒</button>
+        <button class="btn-wishlist">♡ Add to Wishlist</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- You Might Also Like Section -->
+  <div class="suggestions-section">
+    <h2 class="suggestions-title">✨ You might also like</h2>
+    <div class="suggestions-grid">
+      <a href="#" class="suggestion-card">
+        <img class="suggestion-img" src="assets/images/airmax90.jpg" alt="Product">
+        <div class="suggestion-title">Air Max 90</div>
+        <div class="suggestion-price">$119.99</div>
+        <div class="suggestion-rating">★★★★☆ 4.7</div>
+      </a>
+      <a href="#" class="suggestion-card">
+        <img class="suggestion-img" src="assets/images/rev6.webp" alt="Product">
+        <div class="suggestion-title">Nike Revolution 6</div>
+        <div class="suggestion-price">$69.99</div>
+        <div class="suggestion-rating">★★★★☆ 4.5</div>
+      </a>
+      <a href="#" class="suggestion-card">
+        <img class="suggestion-img" src="assets/images/jor.webp" alt="Product">
+        <div class="suggestion-title">Air Jordan 1 Mid</div>
+        <div class="suggestion-price">$159.99</div>
+        <div class="suggestion-rating">★★★★★ 4.9</div>
+      </a>
+      <a href="#" class="suggestion-card">
+        <img class="suggestion-img" src="assets/images/dunklow.webp" alt="Product">
+        <div class="suggestion-title">Nike Dunk Low</div>
+        <div class="suggestion-price">$139.99</div>
+        <div class="suggestion-rating">★★★★☆ 4.8</div>
+      </a>
+      <a href="#" class="suggestion-card">
+        <img class="suggestion-img" src="assets/images/blazer mid.jpg" alt="Product">
+        <div class="suggestion-title">Nike Blazer Mid</div>
+        <div class="suggestion-price">$89.99</div>
+        <div class="suggestion-rating">★★★★☆ 4.6</div>
+      </a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="contact" role="contentinfo">
+    <div class="contact-info">
+      <div class="first-info">
+        <img src="assets/images/logo (2).png" alt="Shopiflyz Logo" class="footer-logo">
+        <address>
+          <p>Pakistan KPK, Mardan street 14,<br>Barkhandi 23200</p>
+          <p>📞 <a href="tel:+923454758655">+923454758655</a></p>
+          <p>📧 <a href="mailto:khansfaizan383@gmail.com">khansfaizan383@gmail.com</a></p>
+        </address>
+        <div class="social-icon">
+          <a href="#" aria-label="Facebook">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+          <a href="#" aria-label="Twitter">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+            </svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="second-info">
+        <h4>Support</h4>
+        <ul><li><a href="#">Contact us</a></li><li><a href="#">About us</a></li><li><a href="#">Returns</a></li><li><a href="#">Privacy & Policy</a></li></ul>
+      </div>
+      <div class="third-info">
+        <h4>Shop</h4>
+        <ul><li><a href="#">Men's Shopping</a></li><li><a href="#">Women's Shopping</a></li><li><a href="#">Kids Shopping</a></li><li><a href="#">Discount</a></li></ul>
+      </div>
+      <div class="fourth-info">
+        <h4>Company</h4>
+        <ul><li><a href="#">About</a></li><li><a href="#">Blog</a></li><li><a href="#">Login</a></li></ul>
+      </div>
+      <div class="five">
+        <h4>Subscribe</h4>
+        <p>Receive Updates, Hot Deals, Send New Updates To Your Inbox Daily.</p>
+        <p>Get 10% off on your first purchase when you subscribe.</p>
+      </div>
+    </div>
+  </footer>
+  
+  <div class="end">
+    <p>&copy; 2026 Shopiflyz. All Rights Reserved. Designed By Ahmad Faizan Khan</p>
+  </div>
+</div>
+
+<!-- Cart Modal -->
+<div id="cartModal" class="cart-modal">
+  <div class="cart-modal-content">
+    <h3>✨ Added to Cart!</h3>
+    <p>Air Max 270 React has been added to your cart.</p>
+    <button class="cart-modal-close" id="closeCartModalBtn">Continue Shopping</button>
+  </div>
+</div>
+
+<script src="product.js">
+  
+</script>
+</body>
+</html>
